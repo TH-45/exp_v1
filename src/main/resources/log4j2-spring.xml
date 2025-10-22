@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" packages="com.ai.toptea.itsm.exp_v1.common.service">
+    <Properties>
+        <Property name="LOG_PATH">D:/ieda_deta/exp_v1/logs</Property>
+        <Property name="LOG_FILE_NAME">log4j2.log</Property>
+        <Property name="LOG_LEVEL">INFO</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- 控制台输出，保留系统日志 -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%c %M %-5level] ：%msg%n"/>
+        </Console>
+
+        <!-- 文件输出，只写业务日志 -->
+        <RollingFile name="BusinessFileAppender"
+                     fileName="${LOG_PATH}/${LOG_FILE_NAME}"
+                     filePattern="${LOG_PATH}/log%d{yyyyMMdd}">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%c %M %-5level] ：%msg%n"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+            </Policies>
+        </RollingFile>
+
+        <SleepMonitorAppender name="SleepMonitorAppender"/>
+    </Appenders>
+
+    <Loggers>
+        <!-- 业务日志，写到文件和控制台 -->
+        <Logger name="com.ai.toptea.itsm" level="info" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="BusinessFileAppender"/>
+            <AppenderRef ref="SleepMonitorAppender"/>
+        </Logger>
+
+        <!-- 框架日志，只输出到控制台 -->
+        <Logger name="org.springframework" level="info" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+        <Logger name="org.hibernate" level="info" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <!-- 根日志，只输出到控制台 -->
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>

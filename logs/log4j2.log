@@ -1,0 +1,35 @@
+2025-10-22 10:28:31 [com.ai.toptea.itsm.exp_v1.ExpV1Application logStarting INFO ] ：Starting ExpV1Application using Java 17.0.12 with PID 26412 (D:\ieda_deta\exp_v1\target\classes started by Administrator in D:\ieda_deta\exp_v1)
+2025-10-22 10:28:31 [com.ai.toptea.itsm.exp_v1.ExpV1Application logStartupProfileInfo INFO ] ：No active profile set, falling back to 1 default profile: "default"
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate multipleStoresDetected INFO ] ：Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate registerRepositoriesIn INFO ] ：Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport isStrictRepositoryCandidate INFO ] ：Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.ai.toptea.itsm.exp_v1.core.inter.ProjectManager; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate registerRepositoriesIn INFO ] ：Finished Spring Data repository scanning in 55 ms. Found 0 JDBC repository interfaces.
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate multipleStoresDetected INFO ] ：Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate registerRepositoriesIn INFO ] ：Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-22 10:28:32 [org.springframework.data.repository.config.RepositoryConfigurationDelegate registerRepositoriesIn INFO ] ：Finished Spring Data repository scanning in 114 ms. Found 1 JPA repository interface.
+2025-10-22 10:28:33 [org.springframework.boot.web.embedded.tomcat.TomcatWebServer initialize INFO ] ：Tomcat initialized with port 8080 (http)
+2025-10-22 10:28:33 [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext prepareWebApplicationContext INFO ] ：Root WebApplicationContext: initialization completed in 2043 ms
+2025-10-22 10:28:33 [org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation INFO ] ：HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-22 10:28:33 [org.hibernate.Version logVersion INFO ] ：HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-22 10:28:33 [org.hibernate.cache.internal.RegionFactoryInitiator initiateService INFO ] ：HHH000026: Second-level cache disabled
+2025-10-22 10:28:34 [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo addTransformer INFO ] ：No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-22 10:28:34 [org.hibernate.orm.connections.pooling logConnectionInfo INFO ] ：HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-22 10:28:35 [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService INFO ] ：HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-22 10:28:35 [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean buildNativeEntityManagerFactory INFO ] ：Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22 10:28:36 [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration openEntityManagerInViewInterceptor WARN ] ：spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-22 10:28:37 [org.springframework.boot.web.embedded.tomcat.TomcatWebServer start INFO ] ：Tomcat started on port 8080 (http) with context path '/'
+2025-10-22 10:28:37 [com.ai.toptea.itsm.exp_v1.ExpV1Application logStarted INFO ] ：Started ExpV1Application in 6.784 seconds (process running for 8.549)
+2025-10-22 10:29:43 [org.springframework.web.servlet.DispatcherServlet initServletBean INFO ] ：Initializing Servlet 'dispatcherServlet'
+2025-10-22 10:29:43 [org.springframework.web.servlet.DispatcherServlet initServletBean INFO ] ：Completed initialization in 3 ms
+2025-10-22 10:29:43 [com.ai.toptea.itsm.exp_v1.DeBugTest debug INFO ] ：测试:com.ai.toptea.itsm.exp_v1.core.entity.po
+2025-10-22 10:30:47 [com.ai.toptea.itsm.exp_v1.DeBugTest debug INFO ] ：测试:com.ai.toptea.itsm.exp_v1.core.entity.po
+2025-10-22 10:31:38 [org.springframework.boot.web.embedded.tomcat.GracefulShutdown shutDownGracefully INFO ] ：Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-22 10:31:40 [org.springframework.boot.web.embedded.tomcat.GracefulShutdown doShutdown INFO ] ：Graceful shutdown complete
+2025-10-22 10:31:40 [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean destroy INFO ] ：Closing JPA EntityManagerFactory for persistence unit 'default'
